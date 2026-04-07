@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    <table align="center"  border="2">
+        <tr>
+            <td><img src="./assets/img/orderuk.png" width="70" height="30"/></td>
+            <td><a href="index.html">Home</a></td>
+            <td><a href="about.html">About</a></td>
+            <td><a href="contact.html">Contact</a></td>
+            <td><a href="media.html">Media</a></td>
+            <td><a href="gallery.html">Gallery</a></td>
+            <td><a href="login.html">Login</a></td>
+            <td><a href="register.html">Register</a></td>
+            <td><a href="table.html">Table</a></td>
+        </tr>
+    </table>
+<hr/>
+</header>
+        <main style="text-align: center;">
+            <h1>Register Form</h1><hr/>
+            <h2>Please register to continue</h2>
+            <p>All fields are required</p><hr/>
+
+            <form>
+                <center>
+
+                <fieldset style="width: 400px; text-align: center;">
+
+                <label for="fullname">Full Name:</label><br/>
+                <input type="text" placeholder="Enter your full name" id="fullname" /><br/><br/>
+
+                <label for="email">Email:</label><br/>
+                <input type="email" placeholder="Enter email" id="email"/><br/><br/>
+
+                <label for="pass">Password:</label><br/>
+                <input type="password" placeholder=Password id="pass" /><br/><br/>
+                
+                <label for="age">Age:</label><br/>
+                <input type="number" placeholder="Enter age" min="0" id="age" /><br/><br/>
+
+                <label for="dob">Date of Birth:</label><br/>
+                <input type="datetime-local" placeholder="DOB" id="dob"/><br/><br/>
+
+                <p>Gender:</p>
+
+                <label for="male">Male</label>
+                <input type="radio" id="male" name="gender" value="male"/>
+                <label for="female">Female</label>
+                <input type="radio" id="female" name="gender" value="female"/>
+                <label for="other">Other</label>
+                <input type="radio" id="other" name="gender" value="other"/>
+
+                <p>Hobbies:</p>
+
+                <label>Sports</label>
+                <input type="checkbox" />
+                <label>Cricket</label>
+                <input type="checkbox" />
+                
+                <label>Football</label>
+                <input type="checkbox" />
+                <label>Hockey</label>
+                <input type="checkbox" /><br/><br/>
+
+                <label for="country">Select Country:</label>
+                <select name="Country" id="country" >
+                    <option>Choose country</option>
+                    <option value="pakistan">Pakistan</option>
+                    <option value="india">India</option>
+                    <option value="uae">UAE</option>
+                </select><br/><br/>
+
+                <label for="file">Upload your Photo:</label>
+                <input type="file" id="file" /><br/><br/>
+
+                <input type="reset" />
+                <input type="submit"/><br/><br/>
+
+                <a href="#">Already a User?</a>
+
+            </fieldset>
+
+                </center>
+            </form><hr/>
+             <p >&copy; 2026 Usman Tech Solutions. All rights reserved.</p>
+        </main>
+       
+</body>
